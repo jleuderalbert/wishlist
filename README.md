@@ -11,7 +11,6 @@ Hier schreibt Janek alle seine (verrückten) Wünsche auf.
 ## Klamotten
   
 - Classic/Light Merino Wool Crewneck von Colorful Standard in dunkler, gedeckter Farbe zb Navy, Dunkelgrün oder Anthrazit, alternativ auch Hellgrau oder Elfenbein (Größe S)
-- Charles Thyrwhitt Merino-Strickjacke mit Schalkragen, alle Farben außer dem Dunkelbraun (Größe M)
 - Uniqlo Heattech Thermo Unterhose lang (ruhig mehrfach)
 - Vans Old Skool Größe 45 klassisch Schwarz (mit weißen Rändern etc)
 
