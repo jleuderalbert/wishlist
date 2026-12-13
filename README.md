@@ -12,23 +12,15 @@ Hier schreibt Janek alle seine (verrückten) Wünsche auf.
   
 - Classic/Light Merino Wool Crewneck von Colorful Standard in dunkler, gedeckter Farbe zb Navy, Dunkelgrün oder Anthrazit, alternativ auch Hellgrau oder Elfenbein (Größe S)
 - Charles Thyrwhitt Merino-Strickjacke mit Schalkragen, alle Farben außer dem Dunkelbraun (Größe M)
-- Stutterheim Stockholm Long Raincoat Green (vermutlich Größe M, evtl. auch S)
-- Schicke Handschuhe in Grau, Schwarz oder Navy
+- Uniqlo Heattech Thermo Unterhose lang (ruhig mehrfach)
+- Vans Old Skool Größe 45 klassisch Schwarz (mit weißen Rändern etc)
 
 ## Küche
 
-- Staub Cocotte, rund &#x2300; 26cm, schwarz
 - Demeyere Edelstahl Bratpfanne Multiline 7 / Industry 5, &#x2300; 24cm
-- Demeyere Apollo 7 Sauteuse, konisch, &#x2300; 22 oder 24 cm
-- Ikea Küchenteile
-  - Metod Korpus Unterschrank, weiß, 80x60x80
-  - Maxmiera Schublade, niedrig, weiß 80x60
-  - Utrusta Boden, weiß, 80x60
-  - 2x Utrusta Schanier 110°
-  - Metod Korpus Unterschrank, weiß, 40x60x80
-  - Maxmiera Schublade, niedrig, weiß 40x60
-  - Utrusta Boden, weiß, 40x60
-  - Utrusta Schanier 153°
+- 2x ENHET Wandkorpus mit Böden, anthrazit, 60x30x75 cm
+- WMF Gourmet Edelstahl Schüsselset 4-teilig
+- Staub Silikon Griffe (eckig, nicht rund)st
 
 ## Bücher
 
@@ -38,9 +30,9 @@ Hier schreibt Janek alle seine (verrückten) Wünsche auf.
   <summary>Zum Beispiel folgende Bände</summary>
   
   <ul>
-    <li><a href="https://amzn.eu/d/gZJXS3R">Thud!</a></li>
-    <li><a href="https://www.thalia.de/shop/home/artikeldetails/A1033432297">The Colour of Magic</a></li>
-    <li><a href="https://www.thalia.de/shop/home/artikeldetails/A1033431886">The Light Fantastic</a></li>
+    <li><a href="https://www.thalia.de/shop/home/artikeldetails/A1032817638">Moving Pictures</a></li>
+    <li><a href="https://www.thalia.de/shop/home/artikeldetails/A1039909937">The Truth</a></li>
+    <li><a href="https://www.thalia.de/shop/home/artikeldetails/A1045789698">Monstrous Regiment</a></li>
 
     <p style="margin-top: 10px">
       Cover sollten in folgendem Stil sein und ein wenig wie aus Stoff wirken
@@ -49,20 +41,23 @@ Hier schreibt Janek alle seine (verrückten) Wünsche auf.
   </ul>
     
   </details>
+- Dungeon Crawler Carl (auf Englisch)
 - Enter Shikari
   - Dear Future Historians
   - A Treatise on Possibility
 - The Complete Japanese Joinery
 
+## Spiele
+
+- Hitster Original
+- 
+
 ## Schallplatten
 
-- Unleash The Archers (Nur im Napalm Records Store)
-  - Apex
 - Red Hot Chilli Peppers
   - I'm With You
 - Heaven Shall Burn
   - Veto
-  - Heimat
 - Enter Shikari
   - The Mindsweep
   - A Flash Flood of Colour
@@ -71,25 +66,18 @@ Hier schreibt Janek alle seine (verrückten) Wünsche auf.
   - Vengeance Falls
 - Rise Against
   - Long Forgotten Songs
-  - Ricochet
  
 ## Filme (Blu-Ray)
 
 - Herr der Ringe Collection Extended Cut
-- Dune Part 1 & 2
-- The Batman
-- Batman - Christopher Nolan Reihe
-- James Bond (insbesondere die Craig Reihe)
 - Mission Impossible Collection
 - Bourne Collection
-- Drive
-- Blade Runner & Blade Runner 2049
 - Mad Max: Fury Road
- 
-## Wohnung
-
-- Homematic IP Heizkörperthermostat Basic (1x)
-- Homematic Tür- und Fensterkontakt (2x)
+- Tarantino Filme (außer Pulp Fiction)
+- Auf der Flucht
+- Stunde des Patrioten
+- Das Kartell
+- Jagd auf Roter Oktober
 
 ## Werkzeug & Ähnliches
 
