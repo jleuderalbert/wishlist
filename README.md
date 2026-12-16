@@ -17,9 +17,15 @@ Hier schreibt Janek alle seine (verrückten) Wünsche auf.
 ## Küche
 
 - Demeyere Edelstahl Bratpfanne Multiline 7 / Industry 5, &#x2300; 24cm
-- 2x ENHET Wandkorpus mit Böden, anthrazit, 60x30x75 cm
 - WMF Gourmet Edelstahl Schüsselset 4-teilig
-- Staub Silikon Griffe (eckig, nicht rund)st
+- Staub Silikon Griffe (eckig, nicht rund)
+- Hochwertiges Olivenöl (z.B. Jordan Olivenöl)
+- Hochwertige Gewürze (z.B. (geräuchertes) Paprikapulver, Chilipulver oder Zimtstangen)
+
+## Möbel
+
+- 2x ENHET Wandkorpus mit Böden, anthrazit, 60x30x75 cm
+- 4x RS-Möbel Polsterstuhl Lotta
 
 ## Bücher
 
@@ -49,7 +55,6 @@ Hier schreibt Janek alle seine (verrückten) Wünsche auf.
 ## Spiele
 
 - Hitster Original
-- 
 
 ## Schallplatten
 
@@ -85,7 +90,7 @@ Hier schreibt Janek alle seine (verrückten) Wünsche auf.
 
 - Baustaubsauger Metabo ASA 30 H PC
 
-- Hobellade von [Bau Woodworks](https://bau-woodworks.com/produkt/multifunktions-hobellade-mfh/)
+- Hobellade von [Ricker-Bau-Tools](https://rbt.tools/products/multifunktions-hobellade-mfh/)
 
 - Japansäge Kataba (z.B. [Z-Saw](https://www.dictum.com/de/japansaegen-baaa/z-saw-kataba-250-laengs-712817?number=712817))
 - Japansäge Azebiki (z.B. [Z-Saw](https://www.dictum.com/de/japansaegen-baaa/azebiki-saege-90-712247?number=712247))
@@ -102,7 +107,7 @@ Hier schreibt Janek alle seine (verrückten) Wünsche auf.
 - Einhandzwingen von Piher
 - Korpuszwingen von Piher
 
-- Eig eher Projekt als Werkzeug: Kumiko Kit von [Bau Woodworks](https://bau-woodworks.com/produkt-kategorie/kumiko-kits-de/)
+- Eig eher Projekt als Werkzeug: Kumiko Kit von [Ricker-Bau-Tools](https://rbt.tools/collections/kumiko)
 
 - Bosch 18V Pro-Core Akku mit mindestens 5,5Ah
 
